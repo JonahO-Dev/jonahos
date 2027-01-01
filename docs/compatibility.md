@@ -6,7 +6,7 @@
 
 | Component | Checked build | Source and availability | Can run alone? |
 | --- | --- | --- | --- |
-| JonahOS | 0.1.0-rc.2 | This local review candidate | Documentation, media and verification tools |
+| JonahOS | 0.1.0-rc.3 | This local review candidate | Documentation, media and verification tools |
 | Memory | 0.6.0-rc.1 | [jonahos-shared-ai-memory at ac76981](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73) | Yes, temporary local D1/KV or a private Worker |
 | Dot | 4.0.0-rc.3 | [jonahos-chief-of-staff at 8be17cd](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44) | Yes, guided chat or workbook. Connected modules need their own services. |
 | Capital | 0.6.0-rc.3 | [jonahos-capital at fb3eba1](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106) | Yes, local Worker or offline preview |
@@ -29,6 +29,8 @@ Memory’s [v0.6.0-rc.1 release](https://github.com/JonahO-Dev/jonahos-shared-ai
 | ChatGPT | Local callback test | Reference workflow for ChatGPT Dot | Local cross-repository test used this callback profile |
 | Claude | Local callback test | Untested | Adapter supports this label. Live grant unverified. |
 | Gemini | Local callback test | Untested | Adapter supports this label. Live grant unverified. |
+
+**[Saving and resuming without a mention](memory.md#8-save-and-resume-automatically)** · ChatGPT and Claude can follow project or account instructions with an enabled connector and the appropriate grants. Actions may still need approval. Gemini uses explicit app selection and manual write confirmation here. The automatic workflow does not cover Gemini. Each assistant also needs independent storage access to open a file.
 
 Callback tests simulate client registrations. They do not establish current subscription eligibility, provider approval or automatic tool selection. Follow the [client guide](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md) for the account in use.
 

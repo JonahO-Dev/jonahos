@@ -1,4 +1,4 @@
-# A 86-second introduction to JonahOS
+# An 89-second introduction to JonahOS
 
 [Play or download the MP4](JonahOS-Tour.mp4) · [Full-size screens](../docs/gallery.md) · [Overview](../README.md)
 
@@ -6,22 +6,27 @@ The film is silent with on-screen captions. The right column is a voiceover scri
 
 | Time | On screen | Narration |
 | --- | --- | --- |
-| 00–08 | Memory console. Fill and save the Tidepool checkpoint. | “Imagine you’re building a field guide that has to work on a ferry with no signal. What should the next assistant know?” |
-| 08–12 | Saved version 1 | “Memory keeps the goal, the decision and the next test together.” |
-| 12–19 | A separate local MCP reader retrieves the record | “A second client finds the offline requirement and the ferry test with a search. This client can read, but can’t edit.” |
-| 19–25 | Dot’s conversation opens on a promise and morning briefing. | “Alex owes Maya workshop notes. Dot finds the promise in Sent and checks for a later reply.” |
-| 25–31 | Ask about today’s meetings. | “The portfolio review overlaps design lab. Dot finds an opening at three thirty.” |
-| 31–35 | Confirm the move. | “Alex confirms. Dot checks the review appears only once.” |
-| 35–42 | Check for overlooked opportunities. | “A studio visit email mentions a summer internship. Dot finds the deadline, but can’t verify an application.” |
-| 42–51 | Request thirty minutes of prep and confirm. | “Alex asks for half an hour. Dot offers a free slot after the visit and verifies the new block.” |
-| 51–60 | Alex already applied. Confirm which block to remove. | “It turns out Alex already applied. Dot removes just the prep block and checks that the review stayed put.” |
-| 60–69 | Capital Today and Pipeline | “In Capital, you can see the next interview and compare applications side by side, even for different roles at the same organization.” |
-| 69–74 | Network map | “The map keeps track of who introduced you to whom.” |
-| 74–81 | Elia Fern’s contact history | “Elia is a friend. You can remember the walk and the prints you promised without creating a job application.” |
-| 81–86 | Relationships view | “Start with one tool. Connect another when you need it.” |
+| 00–07 | ChatGPT creates Hackathon.csv. A decision, file link and next step are saved. | “Entry stays free. Sponsors give two hundred fifty dollars each. The budget is ready for a buffer.” |
+| 07–10 | ChatGPT reaches its usage limit. The pointer selects Claude. | “At the limit, I switch to Claude.” |
+| 10–14 | The user asks about sponsors. Claude opens the same file. | “I don’t repeat the decision or upload the file.” |
+| 14–22 | The file advances to v2. The 10% buffer adds $500. | “Claude adds the buffer to the original budget. We need twenty-two sponsors to cover fifty-five hundred dollars.” |
+| 22–28 | Dot’s conversation opens on a promise and morning briefing. | “Alex owes Maya workshop notes. Dot finds the promise in Sent and checks for a later reply.” |
+| 28–34 | Ask about today’s meetings. | “The portfolio review overlaps design lab. Dot finds an opening at three thirty.” |
+| 34–38 | Confirm the move. | “Alex confirms. Dot checks the review appears only once.” |
+| 38–45 | Check for overlooked opportunities. | “A studio visit email mentions a summer internship. Dot finds the deadline, but can’t verify an application.” |
+| 45–54 | Request thirty minutes of prep and confirm. | “Alex asks for half an hour. Dot offers a free slot after the visit and verifies the new block.” |
+| 54–63 | Alex already applied. Confirm which block to remove. | “It turns out Alex already applied. Dot removes just the prep block and checks that the review stayed put.” |
+| 63–72 | Capital Today and Pipeline | “In Capital, you can see the next interview and compare applications side by side, even for different roles at the same organization.” |
+| 72–77 | Network map | “The map keeps track of who introduced you to whom.” |
+| 77–84 | Elia Fern’s contact history | “Elia is a friend. You can remember the walk and the prints you promised without creating a job application.” |
+| 84–89 | Relationships view | “Start with one tool. Connect another when you need it.” |
 
-## How it was recorded
+## What the viewer sees
 
-The Memory and Capital scenes are local browser recordings from the first cut. The center section uses the [approved Chief of Staff recording](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/docs/images/conversation.gif) in full, with chapter captions beside the chat. Dot is the guided offline example with scripted replies. The calendar is simulated. No live accounts or real records appear.
+The opening illustrates two chats with shared storage. It uses the [Memory budget example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/images/file-handoff.gif) and labels both chats as simulated. The person switches assistants manually. JonahOS retains a decision, a next step and a versioned link. Each assistant needs its own storage connection. Only confirmed saves survive an interruption.
 
-To repeat the scenarios, follow [setup](../docs/install.md). In Memory use `examples/handoff.json` and search for `offline field guide`. In Dot open `demo/chat.html`, or reproduce the recorded prompts with `tests/tour.py` in the component checkout. In Capital open **Network → Map** and **Contacts → All → Elia Fern**. Omit credential entry and inspect each scene before export.
+[Run the local budget check](../docs/verification.md#replay-the-budget-handoff) or [try it across two accounts](../docs/memory.md#8-save-and-resume-automatically). The local check uses the actual Memory service with simulated storage and two callback profiles. It cannot certify a provider session.
+
+The center section uses the [approved Chief of Staff recording](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/docs/images/conversation.gif) in full, with chapter captions beside the chat. Dot is the guided offline example with scripted replies. The calendar is simulated. No live accounts or real records appear. Capital is a browser recording of the local app with fictional data.
+
+For [setup](../docs/install.md), open `demo/chat.html` in Dot or reproduce its prompts with `tests/tour.py`. In Capital open **Network → Map** and **Contacts → All → Elia Fern**. Keep credentials and personal records out of recordings.

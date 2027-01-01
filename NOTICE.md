@@ -1,6 +1,6 @@
 # Asset and license notes
 
-The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses 16 unchanged component images and five direct captures of the local guided chat. The tour records the same applications with fictional records.
+The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses 16 unchanged component images and five direct captures of the local guided chat. The tour starts with an original illustrated handoff based on the [Memory example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/images/file-handoff.gif). The labeled simulation uses fictional figures and a user-initiated switch. Dot and Capital use local demo recordings.
 
 | Directory | Origin | Notice |
 | --- | --- | --- |

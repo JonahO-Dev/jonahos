@@ -12,3 +12,4 @@ jobs:
           persist-credentials: false
       - run: python3 tools/check.py
       - run: node --check tools/check-bridge.mjs
+      - run: node --check tools/check-handoff.mjs

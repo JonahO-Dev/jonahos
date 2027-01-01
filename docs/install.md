@@ -53,7 +53,9 @@ JonahOS/
 
 ## Memory
 
-[Open the eight-step Memory guide](memory.md). Start in the Memory folder and run `npm ci`, then `npm run handoff`. If you see the keyboard test, the local handoff works. The next steps create a Cloudflare account, D1 and KV, then deploy the existing MCP server. Connect one assistant at a time.
+[Open the nine-step Memory guide](memory.md). Start in the Memory folder and run `npm ci`, then `npm run handoff`. If you see the keyboard test, the local handoff works. The next steps create a Cloudflare account, D1 and KV, then deploy the existing MCP server. Connect one assistant at a time.
+
+**Already connected?** [Set up automatic saves and retrieval](memory.md#8-save-and-resume-automatically) in ChatGPT and Claude. Try the two prompts in fresh chats, then check the same file in shared storage. Gemini uses manual selection and confirmation.
 
 **Check** · The deployed endpoint uses the Worker’s HTTPS address plus `/mcp`. An owner key belongs on your Worker’s consent page only. A real handoff should preserve the latest version and next action.
 
@@ -74,7 +76,7 @@ JonahOS/
 Use a disposable workspace. Allow about 5–15 minutes per local test, 30–60 minutes per hosted Worker, 30–60 minutes for the blank workbook and several hours for the optional Microsoft flows. These are planning estimates. Account approval can take longer. Allow 2 GB of free space for local tools.
 
 1. **Test each product independently.** Memory steps 1–2, Capital steps 1–2 and Dot step 1. For developers, [run the integration check](verification.md) before using cloud services.
-2. **Memory + Capital.** Use one Cloudflare account and two databases. Finish Capital steps 3–5 first. Finish Memory steps 3–7. Follow Memory step 8 to bind `CRM` to the Capital Worker and reconnect one assistant. Check that a read grant gives five CRM tools. Verify your own staging record through `crm_today`.
+2. **Memory + Capital.** Use one Cloudflare account and two databases. Finish Capital steps 3–5 first. Finish Memory steps 3–7. Follow Memory step 9 to bind `CRM` to the Capital Worker and reconnect one assistant. Check that a read grant gives five CRM tools. Verify your own staging record through `crm_today`.
 3. **Dot + Memory.** After Dot steps 2–3, attach the permitted Memory connection to your assistant where available. Enable only the approved project. Ask Dot to retrieve `demo/garden` and name its next action. If the connection is unavailable to Dot, use the two independently. No automatic replication occurs.
 4. **Dot + Capital.** Finish the Outlook snapshot and optional text pilot. Follow Capital step 7. Use the Dot workbook ID and **Mail Text** folder ID. Test with `checkNow` before installing the recurring email check. Review one fictional receipt and rerun to check duplicates.
 5. **Turn on selected schedules last.** Verify each timer and each destination one at a time. Enable the read-only briefing after its sources are ready. Calendar edits, replies and the history recorder are optional. The public Memory adapter offers a subset of the dedicated Capital test connector.

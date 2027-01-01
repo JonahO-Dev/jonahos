@@ -1,6 +1,6 @@
 # JonahOS in use
 
-[Overview](../README.md) · [86-second screen recording](../demo/JonahOS-Tour.mp4) · [Narration and shot list](../demo/storyboard.md)
+[Overview](../README.md) · [89-second tour](../demo/JonahOS-Tour.mp4) · [Narration and shot list](../demo/storyboard.md)
 
 All 21 views below are original browser captures from the [checked builds](compatibility.md). Click a picture for the full resolution. The records are fictional. The three scenarios are independent.
 

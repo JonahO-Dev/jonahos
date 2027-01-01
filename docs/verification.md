@@ -25,6 +25,18 @@ The setup kit’s HTML guide reads bundled examples locally. A checkmark is a re
 
 Run `python3 tools/check.py` with Python 3.10 or newer. This checks relative links, simple heading fragments, image references, example settings and version pins offline. It does not request remote URLs. The five dark Dot screenshots are checked against manifest digests. The other screenshots are matched against their original files when source folders are supplied. To review screenshots against trusted source directories, provide those three paths in the same order as the integration test.
 
+## Replay the budget handoff
+
+Use Node.js 24 and a trusted copy of [Memory](memory.md). Run `npm ci` inside Memory once. Back in the flagship folder, run the [handoff test](../tools/check-handoff.mjs). Adjust the path if the extracted folder has a different name.
+
+```sh
+node tools/check-handoff.mjs ../jonahos-shared-ai-memory
+```
+
+Expect one decision, one file link, two revisions, $5,500 and 22 sponsors. The test starts Memory locally, authorizes two OAuth callback profiles and checks that the second finds the saved decision and next step. It maps a fictional URL to one temporary CSV, edits it in place and verifies both versions reference the same link. The file is removed at the end.
+
+The test uses the real Memory Worker and simulated storage. It does not open native chats, exercise a model’s tool choice or reproduce an account limit. Use the [fresh-chat test](memory.md#8-save-and-resume-automatically) to check your own account and storage connector.
+
 ## Integration check
 
 Use Git, Node.js 24 and npm. Prepare the exact Memory and Capital revisions in [installation](install.md). If available, extract the checked Dot package alongside them. Run these commands in Bash from the umbrella root.

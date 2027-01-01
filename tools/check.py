@@ -99,6 +99,10 @@ def main():
     require(struct.unpack(">II", (ASSETS / "social-preview.png").read_bytes()[16:24])
             == (1280, 640), "social preview dimensions")
     require((ROOT / "demo/JonahOS-Tour.mp4").read_bytes()[4:8] == b"ftyp", "tour")
+    instructions = (ROOT / "examples/assistant-instructions.txt").read_text(encoding="utf-8")
+    require(0 < len(instructions) <= 1500, "assistant instruction length")
+    require("```text\n" + instructions + "```" in pages[ROOT / "docs/memory.md"],
+            "assistant instructions match the copyable block")
     require(data("examples/checkpoint.json")["expected_version"] == 0, "fresh record")
     require(data("examples/capital-binding.json")["services"][0]["entrypoint"]
             == "CrmService", "binding")

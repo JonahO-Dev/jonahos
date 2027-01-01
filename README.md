@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="demo/JonahOS-Tour.mp4"><strong>Watch the 86-second tour</strong></a> &nbsp; · &nbsp;
+  <a href="demo/JonahOS-Tour.mp4"><strong>Watch the 89-second tour</strong></a> &nbsp; · &nbsp;
   <a href="docs/gallery.md">Screenshots</a> &nbsp; · &nbsp;
   <a href="docs/install.md">Step-by-step setup</a> &nbsp; · &nbsp;
   <a href="docs/architecture.md">Architecture</a> &nbsp; · &nbsp;
@@ -31,6 +31,7 @@ Start with the problem you have. Each component works on its own. This repositor
 | --- | --- |
 | [Try Dot in one minute](docs/dot.md) | Extract Chief of Staff and open `demo/chat.html`. Ask what meetings you have today. |
 | [Install Memory](docs/memory.md) | Test a handoff locally. Deploy your own Worker when you want to connect assistants. |
+| [Resume without mentioning JonahOS](docs/memory.md#8-save-and-resume-automatically) | Paste the instructions in ChatGPT and Claude, then test in a fresh chat. |
 | [Set up Capital](docs/capital.md) | Try a contact edit and undo it. Add a private website or Sheet later. |
 | [Connect everything](docs/install.md) | Get the ZIPs and follow the file map. Only the calendar package goes into Power Automate. |
 
@@ -54,7 +55,9 @@ Look for **Check keyboard navigation**. Three local test clients pass a project 
 
 ### Memory · Pick up the next task
 
-A field guide needs to work on a ferry with no signal. One assistant records the offline requirement. Another reports that search passed. A third can see the original decision and the remaining keyboard test. If two clients edit the same version, the later stale save is refused.
+In the [tour](demo/JonahOS-Tour.mp4), ChatGPT saves a $5,000 budget, a decision to keep entry free and a link to the spreadsheet. You hit a usage limit and switch to Claude. “Pick up the hackathon budget” is enough to resume. Claude adds the planned buffer to the same file and calculates the number of sponsors.
+
+The chats illustrate a workflow with shared storage. [Set up automatic saves and retrieval](docs/memory.md#8-save-and-resume-automatically) in ChatGPT and Claude, or [run the local handoff check](docs/verification.md#replay-the-budget-handoff).
 
 Use Memory on its own for project notes or grant a connected client separate access to Capital. Store a file reference once and give each assistant its own file access. Saving the link never grants permission to open it. [Install Memory](docs/install.md#memory) · [Client setup](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md) · [Try a checkpoint](examples/checkpoint.json)
 
@@ -103,7 +106,7 @@ Dotted paths require separate setup. [Technical architecture](docs/architecture.
 | Claude | OAuth callback tested locally | Unverified | Through an authorized adapter |
 | Gemini | OAuth callback tested locally | Unverified | Through an authorized adapter |
 
-Native connections depend on the provider and workspace. [Compatibility and tested limits](docs/compatibility.md)
+ChatGPT and Claude can use saved instructions to look up and checkpoint work. The [setup guide](docs/memory.md#8-save-and-resume-automatically) covers project settings, approvals and file permissions. For Gemini, select the app manually and confirm writes. Native connections depend on the provider and workspace. [Compatibility and tested limits](docs/compatibility.md)
 
 ## What we measured
 
@@ -118,15 +121,15 @@ Native connections depend on the provider and workspace. [Compatibility and test
 
 ## Demonstrations
 
-[Watch the screen recording](demo/JonahOS-Tour.mp4) · [Read the narration](demo/storyboard.md) · [Open all 21 screenshots](docs/gallery.md)
+[Watch the tour](demo/JonahOS-Tour.mp4) · [Read the narration](demo/storyboard.md) · [Open all 21 screenshots](docs/gallery.md)
 
-The 86-second tour starts with a project handoff, moves into Dot chat at 00:19 and opens Capital at 01:00. Each scene runs locally with fictional records.
+The 89-second tour opens with a simulated ChatGPT → Claude handoff. Dot’s guided chat starts at 00:22 and Capital’s local recording at 01:03. All examples use fictional records.
 
 ## Privacy and release status
 
 Use fictional records first. Each hosted component needs its own credentials. Keep calendar writes off during setup. Use the Outlook bridge only when the organization permits every transfer and destination. Read the [security notes](SECURITY.md) before connecting accounts, including current development dependency findings.
 
-**Umbrella 0.1.0-rc.2** · [Release notes](docs/release.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+**Umbrella 0.1.0-rc.3** · [Release notes](docs/release.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
 ## Author and acknowledgments
 

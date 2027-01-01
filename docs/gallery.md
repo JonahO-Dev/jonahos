@@ -1,8 +1,8 @@
 # JonahOS in use
 
-[Overview](../README.md) · [75-second screen recording](../demo/JonahOS-Tour.mp4) · [Narration and shot list](../demo/storyboard.md)
+[Overview](../README.md) · [86-second screen recording](../demo/JonahOS-Tour.mp4) · [Narration and shot list](../demo/storyboard.md)
 
-All 16 views below are original browser captures from the [checked builds](compatibility.md). Click a picture for the full resolution. The records are fictional. The three scenarios are independent.
+All 21 views below are original browser captures from the [checked builds](compatibility.md). Click a picture for the full resolution. The records are fictional. The three scenarios are independent.
 
 ## Memory
 
@@ -25,7 +25,20 @@ These are the project’s own local interfaces. No native vendor chat is picture
 
 ## Dot
 
-**From inbox to decision.** Alex has a poster to deliver and two events in the same time slot. The demo runs locally using fictional provider data.
+**Start in the conversation.** Open [the chat walkthrough](dot.md) and use the fictional prompts below. These captures come from the local guided chat in `demo/chat.html`. They show the demonstration’s responses and simulated calendar.
+
+| A morning brief and a promise | “What meetings do I have today?” |
+| --- | --- |
+| [![A morning briefing with three priorities](../assets/dot/chat-brief.png)](../assets/dot/chat-brief.png) | [![Dot finds the overlapping review](../assets/dot/chat-conflict.png)](../assets/dot/chat-conflict.png) |
+| **“Yes, move it”** | **“Any internships I missed?”** |
+| [![Dot verifies a new time after confirmation](../assets/dot/chat-move.png)](../assets/dot/chat-move.png) | [![Dot finds a deadline but no submission receipt](../assets/dot/chat-opportunity.png)](../assets/dot/chat-opportunity.png) |
+
+[Check a targeted removal](../assets/dot/chat-undo.png) · [Play the conversation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/docs/images/conversation.gif)
+
+<details>
+<summary>Inspect the supporting workspace and source records</summary>
+
+The expanded demo in `demo/index.html` includes these additional views.
 
 | Start the day | Inspect the evidence |
 | --- | --- |
@@ -34,6 +47,8 @@ These are the project’s own local interfaces. No native vendor chat is picture
 | [![Tracked commitment and its evidence](../assets/dot/06-commitment.png)](../assets/dot/06-commitment.png) | [![Compare options before choosing a venue](../assets/dot/07-decision.png)](../assets/dot/07-decision.png) |
 
 The local briefing uses scripted prose. The calendar receipt demonstrates the local adapter. No real Outlook item changed. Reproduce with `python tests/browser.py --capture` in a disposable copy of the [Dot package](dot.md).
+
+</details>
 
 ## Capital
 

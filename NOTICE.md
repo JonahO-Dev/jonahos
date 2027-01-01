@@ -1,11 +1,11 @@
 # Asset and license notes
 
-The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses unchanged component PNGs. The tour records the same applications with fictional records.
+The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses 16 unchanged component images and five direct captures of the local guided chat. The tour records the same applications with fictional records.
 
 | Directory | Origin | Notice |
 | --- | --- | --- |
 | `assets/memory` and `assets/jos.png` | [Memory images](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73/docs/images) | Copyright (c) 2026 Jonah |
-| `assets/dot` | Chief of Staff 4.0.0-rc.2, `screenshots` | Copyright (c) 2026 JonahOS contributors |
+| `assets/dot` | [Chief of Staff 4.0.0-rc.3](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44), `screenshots`, `demo/chat.html` and the conversation recording | Copyright (c) 2026 Jonah |
 | `assets/capital` | [Capital images](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106/docs/images) | Copyright (c) 2026 Jonah |
 
 The following MIT terms accompany the included component material. The umbrella’s original materials have no separate grant in this candidate. Provider names indicate interoperability and imply no endorsement.

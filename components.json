@@ -1,6 +1,6 @@
 {
   "name": "jonahos",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0-rc.2",
   "reviewed": "2026-12-31",
   "components": {
     "memory": {
@@ -11,10 +11,16 @@
     },
     "dot": {
       "name": "JonahOS Chief of Staff",
-      "version": "4.0.0-rc.2",
-      "repo": null,
-      "archive": "jonahos-chief-of-staff-4.0.0-rc.2.zip",
-      "sha256": "f37a4714224f22562196bee7499bb836255ffdabd5cc63d325a3482754249cf5"
+      "version": "4.0.0-rc.3",
+      "repo": "https://github.com/JonahO-Dev/jonahos-chief-of-staff",
+      "commit": "8be17cd519f250e6ff0fe5833da9b3b96090bb44",
+      "captures": {
+        "chat-brief.png": "2c65b03d6def1230401ae0a5bdd0b4f2f351c952d7922f775d2677ab1b289eea",
+        "chat-conflict.png": "b83c2b5966f4ddfdf30477cfc2182c111ff9e63862f2d286bfd04a391e5c620e",
+        "chat-move.png": "b2d429151eddd5b5c812ccbc9beb339d175f333a2213e093f4347f9165a22682",
+        "chat-opportunity.png": "c91cb7221519f8852f2ccf527987cf86471d8c679e0ab0756b08df6a42670a32",
+        "chat-undo.png": "eeccd4deffb920f6fcbe314592c5e3e8adbb4abfebca1a90fa167a1178e8e312"
+      }
     },
     "capital": {
       "name": "JonahOS Capital",

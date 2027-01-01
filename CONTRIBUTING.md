@@ -1,6 +1,6 @@
 # Contributing
 
-Use this repository for cross-component examples, setup, compatibility checks and documentation. Submit product fixes in [Memory](https://github.com/JonahO-Dev/jonahos-shared-ai-memory) or [Capital](https://github.com/JonahO-Dev/jonahos-capital). For the [Dot review build](docs/dot.md), provide the package version and a fictional reproduction to the maintainer.
+Use this repository for cross-component examples, setup, compatibility checks and documentation. Submit product fixes in [Memory](https://github.com/JonahO-Dev/jonahos-shared-ai-memory) or [Capital](https://github.com/JonahO-Dev/jonahos-capital). For [Chief of Staff](https://github.com/JonahO-Dev/jonahos-chief-of-staff), provide the package version and a fictional reproduction to the maintainer.
 
 1. Create a focused branch. Explain the user-visible problem and which versions it affects.
 2. Use synthetic examples and omit identifiers, exports, credentials and private links. Follow [security guidance](SECURITY.md).

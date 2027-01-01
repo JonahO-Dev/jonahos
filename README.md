@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="JonahOS — A personal operating system for the AI era. Dot’s daily overview and Capital on mobile.">
+  <img src="assets/hero.png" width="100%" alt="JonahOS — A personal operating system for the AI era. Dot chat with a confirmed calendar change and the Capital pipeline.">
 </p>
 
 <p align="center">
-  <a href="demo/JonahOS-Tour.mp4"><strong>Watch the 75-second tour</strong></a> &nbsp; · &nbsp;
+  <a href="demo/JonahOS-Tour.mp4"><strong>Watch the 86-second tour</strong></a> &nbsp; · &nbsp;
   <a href="docs/gallery.md">Screenshots</a> &nbsp; · &nbsp;
-  <a href="docs/install.md">Install</a> &nbsp; · &nbsp;
+  <a href="docs/install.md">Step-by-step setup</a> &nbsp; · &nbsp;
   <a href="docs/architecture.md">Architecture</a> &nbsp; · &nbsp;
   <a href="docs/evidence.md">Results</a>
 </p>
@@ -16,14 +16,23 @@
 
 Start with the problem you have. Each component works on its own. This repository connects the guides, examples and compatibility checks. The applications live in their own repositories.
 
-| [01 · Memory](https://github.com/JonahO-Dev/jonahos-shared-ai-memory) | [02 · Dot](docs/dot.md) | [03 · Capital](https://github.com/JonahO-Dev/jonahos-capital) |
+| [01 · Memory](https://github.com/JonahO-Dev/jonahos-shared-ai-memory) | [02 · Dot](https://github.com/JonahO-Dev/jonahos-chief-of-staff) | [03 · Capital](https://github.com/JonahO-Dev/jonahos-capital) |
 | --- | --- | --- |
-| [![A read-only MCP client retrieves a field guide](assets/memory/05-reader.png)](assets/memory/05-reader.png) | [![A briefing prioritizes a print deadline](assets/dot/01-briefing.png)](assets/dot/01-briefing.png) | [![Applications grouped by stage](assets/capital/pipeline.png)](assets/capital/pipeline.png) |
+| [![A read-only MCP client retrieves a field guide](assets/memory/05-reader.png)](assets/memory/05-reader.png) | [![Dot calls out a scheduling conflict and suggests a later time](assets/dot/chat-conflict.png)](assets/dot/chat-conflict.png) | [![Applications grouped by stage](assets/capital/pipeline.png)](assets/capital/pipeline.png) |
 | **Where did I leave off?** Resume a project with its goal, decisions and next step. | **What needs attention?** Review a promise, a decision and a calendar conflict together. | **Who should I follow up with?** Connect applications to conversations and introductions. |
-| MCP · Workers · D1 · KV | Sheets · Apps Script · Power Automate | JavaScript · Workers · D1 |
-| [0.6.0-rc.1 · source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73) | [4.0.0-rc.2 · review build](docs/dot.md) | [0.6.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106) |
+| MCP · Workers · D1 · KV | Dot · Sheets · Apps Script · Power Automate | JavaScript · Workers · D1 |
+| [0.6.0-rc.1 · source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73) | [4.0.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44) | [0.6.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106) |
 
 *Actual local screens with fictional records. Dot is the assistant in JonahOS Chief of Staff. Its offline demo simulates provider responses. [View desktop and mobile captures](docs/gallery.md).*
+
+## Start here
+
+| Goal | Your first step |
+| --- | --- |
+| [Try Dot in one minute](docs/dot.md) | Extract Chief of Staff and open `demo/chat.html`. Ask what meetings you have today. |
+| [Install Memory](docs/memory.md) | Test a handoff locally. Deploy your own Worker when you want to connect assistants. |
+| [Set up Capital](docs/capital.md) | Try a contact edit and undo it. Add a private website or Sheet later. |
+| [Connect everything](docs/install.md) | Get the ZIPs and follow the file map. Only the calendar package goes into Power Automate. |
 
 ## Try a handoff
 
@@ -49,11 +58,20 @@ A field guide needs to work on a ferry with no signal. One assistant records the
 
 Use Memory on its own for project notes or grant a connected client separate access to Capital. Store a file reference once and give each assistant its own file access. Saving the link never grants permission to open it. [Install Memory](docs/install.md#memory) · [Client setup](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md) · [Try a checkpoint](examples/checkpoint.json)
 
-### Dot · Protect the hour you need
+### Dot · Run your day in chat
 
-**Bring Outlook into a briefing without a direct assistant-to-Outlook connector.** Where an organization permits it, Power Automate can relay selected Outlook data through private Google storage. Dot can then read the workbook. The workbook also works without a mailbox.
+**Turn ChatGPT Dot into a personal Chief of Staff.** Ask what you promised, catch a deadline in a studio visit email and resolve a calendar conflict without leaving the conversation. Dot proposes a change, waits for confirmation in the demo and checks the saved time.
 
-A project lead sees a deadline and an overlapping portfolio review. The morning briefing only reads. A separate calendar workflow can move an eligible appointment and check what Outlook actually saved. [Permissions and setup](docs/dot.md)
+<p align="center">
+  <img src="assets/dot/chat-brief.png" alt="Dot reports a promise from Sent and gives a morning briefing" width="46%">
+  <img src="assets/dot/chat-move.png" alt="Alex agrees to move the review and Dot verifies 3:30 PM" width="46%">
+</p>
+
+*Guided offline chat with fictional mail and a simulated calendar. The optional dashboard lets you inspect the records behind the answers.*
+
+For school and enterprise accounts, an approved Power Automate bridge can bring Outlook into Dot without a direct AI-to-Outlook connector. The organization must permit all transfers and assistant processing. Calendar writes are separate and disabled by default.
+
+[Try Dot](docs/dot.md) · [Set up Outlook](docs/outlook-setup.md) · [Chief of Staff source](https://github.com/JonahO-Dev/jonahos-chief-of-staff)
 
 ### Capital · Follow the relationship past the interview
 
@@ -100,15 +118,15 @@ Native connections depend on the provider and workspace. [Compatibility and test
 
 ## Demonstrations
 
-[Watch the screen recording](demo/JonahOS-Tour.mp4) · [Read the narration](demo/storyboard.md) · [Open all 16 screenshots](docs/gallery.md)
+[Watch the screen recording](demo/JonahOS-Tour.mp4) · [Read the narration](demo/storyboard.md) · [Open all 21 screenshots](docs/gallery.md)
 
-The 75-second tour starts with a project handoff, moves to a briefing at 00:19 and opens the recruiting pipeline at 00:49. Each scene runs locally with fictional records.
+The 86-second tour starts with a project handoff, moves into Dot chat at 00:19 and opens Capital at 01:00. Each scene runs locally with fictional records.
 
 ## Privacy and release status
 
 Use fictional records first. Each hosted component needs its own credentials. Keep calendar writes off during setup. Use the Outlook bridge only when the organization permits every transfer and destination. Read the [security notes](SECURITY.md) before connecting accounts, including current development dependency findings.
 
-**Umbrella 0.1.0-rc.1** · [Release notes](docs/release.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+**Umbrella 0.1.0-rc.2** · [Release notes](docs/release.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
 ## Author and acknowledgments
 

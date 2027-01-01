@@ -32,6 +32,10 @@ D1 keeps versioned `events` and a `latest` view. The conditional insert prevents
 
 Search ranks tokens against a bounded set of recent accessible rows. A rare term can outperform a vague phrase. For a consequential decision, retrieve the exact project and key, inspect the version and open the original source. [Protocol and limits](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/architecture.md).
 
+## Dot · Conversation first
+
+The [guided chat](dot.md) reads fictional local records in a browser. It demonstrates the interaction before a user grants access. The connected setup uses a private assistant profile, a direct conversation and separate scheduled instructions. It does not turn the offline demo into a hosted chat service. The workbook and dashboard support inspection of the evidence.
+
 ## Dot · Observation and action travel separately
 
 ```mermaid

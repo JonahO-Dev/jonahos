@@ -4,20 +4,26 @@
 
 ## What passed locally
 
-Review date 31 December 2026. The two public source snapshots were checked against their pinned GitHub commits. The Chief of Staff build came from the separate ZIP identified by [SHA-256](../components.json).
+Review date 31 December 2026. All three source snapshots match their [upstream commits](../components.json). The local candidate changes component documentation only.
 
 | Target | Local evidence | Independent reference |
 | --- | --- | --- |
 | Memory | Verification suite including temporary D1 export and restore, OAuth, permissions, handoff, dry-run bundle, browser tests and benchmark | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/runs/52863504199) |
-| Dot | 46 contract checks, 24 strategic checks, simulated 28 + 13 tab installation, mail queue tests, 218 formula structure checks, profile rendering, nine browser views and 86-file distribution review | Offline package. No tenant test. |
+| Dot | 46 contract checks, 24 strategic checks, simulated 28 + 13 tab installation, mail queue tests, 218 formula structure checks, profile rendering, ten browser views and 102 files including the proposed guides | [Upstream validation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/actions/runs/53078560856). No tenant test. |
 | Capital | Built all six application bundles and matched their hashes. Server, connector and nine browser suites passed, including 320 contrast checks. Measured load and unchanged responses. | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-capital/actions/runs/52940499488) |
 | Combined | Two real Workers in one local runtime with isolated data. Mail formatting and parsing exercised using simulated Drive and Sheets. | [Runnable integration check](../tools/check-bridge.mjs) |
 
 Successful build checks do not clear the [open development dependency findings](../SECURITY.md). Use a disposable environment without production credentials. Review dependencies before installing. Use loopback only.
 
+## Installation rehearsal
+
+With disposable IDs, both Wrangler dry runs reported the expected bindings. Memory reported `DB`, `OAUTH_KV` and, after adding the optional service, `CRM` targeting `CrmService`. Capital reported its own database. A locally packaged calendar ZIP opened successfully and the example briefing profile rendered. No resource was created in a provider account.
+
+The setup kit’s HTML guide reads bundled examples locally. A checkmark is a reminder on your device. It cannot verify your credentials or confirm a cloud action.
+
 ## Umbrella only
 
-Run `python3 tools/check.py` with Python 3.10 or newer. This checks relative links, simple heading fragments, image references, example settings and version pins offline. It does not request remote URLs. To review screenshots against trusted source directories, provide those three paths in the same order as the integration test.
+Run `python3 tools/check.py` with Python 3.10 or newer. This checks relative links, simple heading fragments, image references, example settings and version pins offline. It does not request remote URLs. The five dark Dot screenshots are checked against manifest digests. The other screenshots are matched against their original files when source folders are supplied. To review screenshots against trusted source directories, provide those three paths in the same order as the integration test.
 
 ## Integration check
 

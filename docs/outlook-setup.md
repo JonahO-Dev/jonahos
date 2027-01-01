@@ -1,6 +1,6 @@
 # Build the Outlook bridge
 
-[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44) · [Checks](verification.md)
+[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/afb76c7178d2679e32619ec131c679c6be299ad7) · [Checks](verification.md)
 
 Use this after the blank workbook passes its audit. The **snapshot** copies selected metadata and events. **Message text** is optional and creates additional private copies. Each is a scheduled cloud flow built by hand. Neither uses the Calendar Control ZIP.
 
@@ -8,7 +8,7 @@ Use a dedicated test mailbox, a private test calendar and approved Google Drive 
 
 ## 1. Prepare the Drive destination
 
-1. From **Dot Test → Extensions → Apps Script**, reopen **Dot Workbook**. Use **+ → Script** twice, naming the files `Setup` and `OutlookBridge`. Paste [Setup.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/Setup.gs) and [OutlookBridge.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/OutlookBridge.gs) separately. Keep Base in this project.
+1. From **Dot Test → Extensions → Apps Script**, reopen **Dot Workbook**. Use **+ → Script** twice, naming the files `Setup` and `OutlookBridge`. Paste [Setup.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/Setup.gs) and [OutlookBridge.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/OutlookBridge.gs) separately. Keep Base in this project.
 2. Click **Services → + → Google Sheets API → v4 → Add**. For a standard Cloud project also enable the Sheets API in its Cloud console. Save. Select `makeMailRelay` → **Run** once and review the requested access.
 3. Copy the six values from **Execution log** to a private note. Verify the new Drive folder is restricted. In `OutlookBridge.gs` put the spreadsheet ID inside the quotes for `BOOK` and the logged staging file ID inside the quotes for `FILE`. Save.
 
@@ -70,7 +70,7 @@ item()?['isRead']
 6. Repeat the last two cards for **Sent Items**, naming them `SentRead` and `SentRows`. Change **From** to `body('SentRead')?['value']`. Reuse the same six mappings.
 7. For this starter path, leave the extra inbound folder disabled. Add **Compose** named `InboundRead` with `json('{"value":[]}')`, then **Select** named `InboundRows`. Set **From** to `outputs('InboundRead')?['value']` and use the same six mappings.
 
-**Check** · You should have eight actions after Recurrence. This setup uses Compose for the empty third folder. To use a real approved inbound folder later, change both that pair and the snapshot expression together using [the full recipe](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/README.md).
+**Check** · You should have eight actions after Recurrence. This setup uses Compose for the empty third folder. To use a real approved inbound folder later, change both that pair and the snapshot expression together using [the full recipe](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/README.md).
 
 ## 3. Select one calendar and save the snapshot
 
@@ -158,7 +158,7 @@ concat('{"schema":"jos1","at":"',outputs('Stamp'),'","limit":',string(outputs('M
 binary(string(outputs('Snapshot')))
 ```
 
-**Check** · Save → **Test → Manually**. The existing file should contain `jos1`, the UTC time, inbox, sent and inbound arrays, a calendar count of one and a flat events array. If the response is paged or returns 250 events, narrow the test or follow the [capacity notes](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/README.md). For sensitive events check the subject reads Busy and location is blank.
+**Check** · Save → **Test → Manually**. The existing file should contain `jos1`, the UTC time, inbox, sent and inbound arrays, a calendar count of one and a flat events array. If the response is paged or returns 250 events, narrow the test or follow the [capacity notes](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/README.md). For sensitive events check the subject reads Busy and location is blank.
 
 ## 4. Import into Sheets and check replay
 
@@ -173,7 +173,7 @@ binary(string(outputs('Snapshot')))
 
 This step moves message bodies to other storage. Decide retention and permissions for originals, readable copies, file versions and flow history first. Keep both new timers off during testing.
 
-1. In **Dot Workbook**, add [MailBodies.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/MailBodies.gs) as a new script. Fill the five empty fields in `BODY_OS` with the matching IDs from step 1. Save and run `prepareThreeBodies` once. Inspect `BodyQueue.txt` for up to three pending fictional items. If the queue is occupied, reconcile it before proceeding.
+1. In **Dot Workbook**, add [MailBodies.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/MailBodies.gs) as a new script. Fill the five empty fields in `BODY_OS` with the matching IDs from step 1. Save and run `prepareThreeBodies` once. Inspect `BodyQueue.txt` for up to three pending fictional items. If the queue is occupied, reconcile it before proceeding.
 2. In Power Automate create another **Scheduled cloud flow** named **Dot Text Test**. Choose a future start, repeat every 15 minutes, concurrency 1. Add **Google Drive → Get file content** as `ReadQueue` using the existing `BodyQueue.txt` ID.
 3. Add **Compose** named `QueueData` with this expression.
 
@@ -210,7 +210,7 @@ binary(string(setProperty(setProperty(setProperty(setProperty(setProperty(json('
 ```
 
 7. Save and test once. Stop the flow. Verify one file per test item. If a conflict occurs, inspect it before retrying. In Apps Script run `collectBodies` once with automatic collection off. Compare **Mail Bodies** keys and sizes with the archive. The pilot queue should clear.
-8. In **Dot Workbook**, add [MailText.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/email-integration/MailText.gs) separately. Save, run `updateMailText` and inspect the dated files in **Mail Text**. Check readable text against a fictional original. Tables, quoted replies and unusual encodings may need review.
+8. In **Dot Workbook**, add [MailText.gs](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/email-integration/MailText.gs) separately. Save, run `updateMailText` and inspect the dated files in **Mail Text**. Check readable text against a fictional original. Tables, quoted replies and unusual encodings may need review.
 
 **Check** · Match the actual message keys to text and confirm the pilot queue is empty. Zero pending alone does not prove coverage.
 
@@ -220,4 +220,4 @@ binary(string(setProperty(setProperty(setProperty(setProperty(setProperty(json('
 2. Compare distinct indexed keys, body keys, readable content and timestamps. Do not run `collectBodies` during automatic processing.
 3. To stop, disable the text flow first. Check outstanding work. Then run `pauseBodyQueue`, which clears the transfer queue, and `pauseMailText`. Review storage and retention separately.
 
-**Check** · Use the **Mail Text** folder ID for readers. Never supply the archive or incoming folder instead. [Return to Dot setup](dot.md) · [Expression source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/power-automate/EXPRESSIONS.md) · [Microsoft scheduling](https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks)
+**Check** · Use the **Mail Text** folder ID for readers. Never supply the archive or incoming folder instead. [Return to Dot setup](dot.md) · [Expression source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/power-automate/EXPRESSIONS.md) · [Microsoft scheduling](https://learn.microsoft.com/en-us/power-automate/run-scheduled-tasks)

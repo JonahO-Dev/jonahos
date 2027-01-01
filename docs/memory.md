@@ -1,6 +1,6 @@
 # Install JonahOS Memory
 
-[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73) · [Checks](verification.md)
+[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ecc864792b9eeb901773d56f055dd800221c51a0) · [Checks](verification.md)
 
 **First win** · Save a fictional project in a browser, then find it from a second client. Steps 1–2 stay on your computer. Continue to step 3 only to connect an actual assistant.
 
@@ -10,7 +10,7 @@ Already connected? [Set up automatic saves and retrieval in ChatGPT and Claude](
 
 ## 1. Download and open the right folder
 
-1. If you have the setup kit, open `jonahos-shared-ai-memory`. Otherwise [download the tested ZIP](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/archive/ac769813290127ffa375f6912a07d05256ddbc73.zip). For the latest version, GitHub → **Code → Download ZIP**. These instructions target 0.6.0-rc.1 at `ac76981`.
+1. [Download the tested ZIP](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/archive/ecc864792b9eeb901773d56f055dd800221c51a0.zip). For the latest version, GitHub → **Code → Download ZIP**. These instructions target 0.6.0-rc.1 at `ecc8647`.
 2. Windows → right-click → **Extract All**. Mac → double-click the ZIP. Move the extracted folder somewhere private. Open it until you see `package.json`, `src` and `wrangler.example.jsonc` together.
 3. Install [Node.js 24](https://nodejs.org/en/download) for your computer with npm included. Reopen the folder after installation. On Windows click File Explorer’s address bar, type `cmd` and press Enter. On Mac open Terminal, type `cd` followed by a space, drag the extracted folder into Terminal and press Return.
 4. Run each line separately. On Windows use Command Prompt. In PowerShell use `npm.cmd` and `npx.cmd` if script execution is blocked.
@@ -21,7 +21,7 @@ npm --version
 npm ci
 ```
 
-**Check** · Node prints `v24` followed by its minor version. npm prints a version and installs from the lockfile. If npm cannot find `package.json`, move one folder deeper. Keep these local tools on your own computer. See [known limits](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/SECURITY.md).
+**Check** · Node prints `v24` followed by its minor version. npm prints a version and installs from the lockfile. If npm cannot find `package.json`, move one folder deeper. Keep these local tools on your own computer. See [known limits](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/SECURITY.md).
 
 ## 2. Pass a project between clients locally
 
@@ -107,7 +107,7 @@ npm run secret
 
 5. Open the deployed HTTPS address, check the hostname and sign into Memory. Recreate the garden checkpoint from step 2 on this instance. Never reuse the temporary demo key.
 
-**Check** · Reload and look for `demo/garden` with version 1. In Cloudflare → **Workers & Pages → your Worker → Bindings**, confirm `DB` and `OAUTH_KV`. See [deployment details](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/install.md) for recovery.
+**Check** · Reload and look for `demo/garden` with version 1. In Cloudflare → **Workers & Pages → your Worker → Bindings**, confirm `DB` and `OAUTH_KV`. See [deployment details](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/installation-reference.md) for recovery.
 
 ## 6. Connect your first assistant
 
@@ -120,7 +120,7 @@ npm run secret
 | Claude | [Connectors](https://claude.ai/customize/connectors) → **+ Add → Add custom connector**. Enter the address and choose Continue. |
 | Gemini | [Gemini](https://gemini.google.com/) → **Settings → Connected Apps → Custom apps → Add a custom app**. Some accounts put Connected Apps under Personal Intelligence. |
 
-3. Choose **OAuth** and automatic or dynamic client registration if offered. If the provider asks for a client ID and secret, follow [provider-specific registration](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md). Never use your owner key as the client secret.
+3. Choose **OAuth** and automatic or dynamic client registration if offered. If the provider asks for a client ID and secret, follow [provider-specific registration](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/clients.md). Never use your owner key as the client secret.
 4. Check the consent page is on your own Worker and the callback matches the provider you opened. Enter the owner key only there. Grant just `demo`, leave saving off and grant no CRM access. Select **Connect** and return to the assistant.
 5. In a fresh conversation, select the new tool and ask the following.
 
@@ -207,7 +207,7 @@ Pick up the Seaglass hackathon budget. What did we decide? Finish the next step 
 ## 9. Optional Capital connection
 
 1. Install Capital separately in the same Cloudflare account. Check it works on its own. Save its **Worker name**, excluding the URL and domain.
-2. Open `wrangler.local.jsonc` in the Memory folder. Add the `services` property from [this example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/examples/capital-binding.json) inside the existing outer braces. Put a comma between properties. For a Worker named `jos-capital-lab` the new property looks like this.
+2. Open `wrangler.local.jsonc` in the Memory folder. Add the `services` property from [this example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/examples/capital-binding.json) inside the existing outer braces. Put a comma between properties. For a Worker named `jos-capital-lab` the new property looks like this.
 
 ```jsonc
 "services": [
@@ -218,6 +218,6 @@ Pick up the Seaglass hackathon budget. What did we decide? Finish the next step 
 3. Preserve the existing database and KV sections. Run the dry run from step 4 again. Expect `env.CRM` with your Capital name and `CrmService` alongside the original two bindings. After checking the target, run `npm run deploy` from Memory. Under the Memory Worker’s bindings check **CRM** points to Capital.
 4. Use a separate test connection for this check or restore the Memory write grant from step 8 afterward. Start with Memory read-only. First choose **No access** for CRM, then reauthorize with CRM read access. Ask for `crm_today` on your fictional installation.
 
-**Check** · Expect zero CRM tools, then five. Granting CRM saves on a disposable instance brings the total to seven. [Binding details](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/capital.md) · [Recovery](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/operations.md) · [Assistant troubleshooting](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md)
+**Check** · Expect zero CRM tools, then five. Granting CRM saves on a disposable instance brings the total to seven. [Binding details](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/capital.md) · [Recovery](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/operations.md) · [Assistant troubleshooting](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/clients.md)
 
 [Cloudflare D1](https://developers.cloudflare.com/d1/get-started/) · [Cloudflare KV](https://developers.cloudflare.com/kv/get-started/) · [ChatGPT controls](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt) · [Claude connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) · [Gemini custom apps](https://support.google.com/gemini/answer/17209137)

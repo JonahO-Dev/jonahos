@@ -4,22 +4,20 @@
 
 ## What passed locally
 
-Review date 31 December 2026. All three source snapshots match their [upstream commits](../components.json). The local candidate changes component documentation only.
+The initial review ran on 31 December 2026. The 1 January 2027 publication includes the [updated component commits](../components.json), revised installation guides and development dependency fixes. The benchmark dates in [Results](evidence.md) refer to the original measurements.
 
 | Target | Local evidence | Independent reference |
 | --- | --- | --- |
-| Memory | Verification suite including temporary D1 export and restore, OAuth, permissions, handoff, dry-run bundle, browser tests and benchmark | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/runs/52863504199) |
-| Dot | 46 contract checks, 24 strategic checks, simulated 28 + 13 tab installation, mail queue tests, 218 formula structure checks, profile rendering, ten browser views and 102 files including the proposed guides | [Upstream validation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/actions/runs/53078560856). No tenant test. |
-| Capital | Built all six application bundles and matched their hashes. Server, connector and nine browser suites passed, including 320 contrast checks. Measured load and unchanged responses. | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-capital/actions/runs/52940499488) |
+| Memory | Verification suite including temporary D1 export and restore, OAuth, permissions, handoff, dry-run bundle, browser tests and benchmark | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/actions/runs/53172881591) |
+| Dot | 46 contract checks, 24 strategic checks, simulated 28 + 13 tab installation, mail queue tests, 218 formula structure checks, profile rendering, ten browser views and checks of the installation guides | [Upstream validation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/actions/runs/53106366817). No tenant test. |
+| Capital | Built all six application bundles and matched their hashes. Server, connector and nine browser suites passed, including 320 contrast checks. Measured load and unchanged responses. | [Verify at the checked commit](https://github.com/JonahO-Dev/jonahos-capital/actions/runs/53172879818) |
 | Combined | Two real Workers in one local runtime with isolated data. Mail formatting and parsing exercised using simulated Drive and Sheets. | [Runnable integration check](../tools/check-bridge.mjs) |
 
-Successful build checks do not clear the [open development dependency findings](../SECURITY.md). Use a disposable environment without production credentials. Review dependencies before installing. Use loopback only.
+Full and production-only npm audits reported no findings in Memory, Capital or the reference connector. [Review the security boundaries](../SECURITY.md) before connecting accounts. Use a disposable environment without production credentials. Review dependencies before installing. Use loopback only.
 
 ## Installation rehearsal
 
 With disposable IDs, both Wrangler dry runs reported the expected bindings. Memory reported `DB`, `OAUTH_KV` and, after adding the optional service, `CRM` targeting `CrmService`. Capital reported its own database. A locally packaged calendar ZIP opened successfully and the example briefing profile rendered. No resource was created in a provider account.
-
-The setup kit’s HTML guide reads bundled examples locally. A checkmark is a reminder on your device. It cannot verify your credentials or confirm a cloud action.
 
 ## Umbrella only
 

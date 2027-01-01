@@ -1,14 +1,14 @@
 # Install JonahOS Capital
 
-[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106) · [Checks](verification.md)
+[All setup paths](install.md) · [Source](https://github.com/JonahO-Dev/jonahos-capital/tree/8bf93974139c8ea968b01ef4d3ef5c81da95f529) · [Checks](verification.md)
 
 **First win** · Open a fictional contact, record a conversation and undo it. For the website, follow steps 1–5. Google Sheets, Dot, email scanning and assistant access are separate options.
 
 ## 1. Get the files
 
-1. In the setup kit open `jonahos-capital`. Otherwise [download the tested ZIP](https://github.com/JonahO-Dev/jonahos-capital/archive/fb3eba1bb811c1b386537aad3687c6db90825106.zip). GitHub → **Code → Download ZIP** gives the latest files. These steps target 0.6.0-rc.3 at `fb3eba1`.
+1. [Download the tested ZIP](https://github.com/JonahO-Dev/jonahos-capital/archive/8bf93974139c8ea968b01ef4d3ef5c81da95f529.zip). GitHub → **Code → Download ZIP** gives the latest files. These steps target 0.6.0-rc.3 at `8bf9397`.
 2. Windows → right-click → **Extract All**. Mac → double-click. Keep the code in a private folder. Open it until you see `package.json`, `crm`, `sheet` and `mail` side by side.
-3. **Just browsing?** The setup kit includes a separate `Previews/JonahOS-Capital-Demo.html`. Open it in your browser. Choose **Contacts → All**, search for Elia Fern and try editing the sample. Reload to discard record changes. To build that page from source, use step 2.
+3. For an offline preview, build the demo in step 2. You can skip the Cloudflare and Google setup.
 
 **Check** · Keep the repository on your computer. Only two files per optional Google integration need to be copied later. No ZIP goes to Cloudflare or Apps Script.
 
@@ -24,7 +24,7 @@ npm run build
 npm run demo:build
 ```
 
-3. Node should report version 24. The build creates `crm/dist` and the demo creates `demo/dist/JonahOS-Capital-Demo.html`. For a temporary database, run the next command.
+3. Node should report version 24. The build creates `crm/dist` and the demo creates `demo/dist/JonahOS-Capital-Demo.html`. Open the HTML file in a browser. Choose **Contacts → All**, search for Elia Fern and edit the sample. Reload to discard changes. To try a temporary database instead, run the next command.
 
 ```sh
 npm run demo
@@ -92,36 +92,36 @@ npx wrangler secret put OWNER_KEY --config crm/wrangler.local.jsonc
 4. Refresh the HTTPS site, confirm the hostname and sign in using your new key. The first authenticated page initializes schema 5. Save the site origin privately without a trailing slash. In **Workers & Pages → your Worker → Bindings**, verify `DB` points to Capital.
 5. In this disposable installation add a fictional contact using **Add a record**. Refresh and open their profile.
 
-**Check** · The record survives. For personal use start with a separate empty database. An explicitly loaded sample remains disposable. Never load the sample while another person or tab saves the first record. [Data modes and recovery](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/operations.md)
+**Check** · The record survives. For personal use start with a separate empty database. An explicitly loaded sample remains disposable. Never load the sample while another person or tab saves the first record. [Data modes and recovery](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/operations.md)
 
 ## 6. Optional Google Sheets sync
 
 1. In a new [blank Sheet](https://sheets.new), name the file **Capital Test**. Set **Share → General access → Restricted**. Use a different workbook from Dot. Select **Extensions → Apps Script**.
-2. Replace the default `Code.gs` with all of [sheet/Code.gs](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/sheet/Code.gs). Change only `SITE` to the HTTPS origin from step 5, inside the existing quotes. Use no trailing slash.
-3. Select **Project Settings → Show appsscript.json manifest file in editor**. Return to **Editor → appsscript.json**. Replace its content with [sheet/appsscript.json](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/sheet/appsscript.json). Save. This manifest enables Drive v3 and controls access. No web app deployment is needed.
+2. Replace the default `Code.gs` with all of [sheet/Code.gs](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/sheet/Code.gs). Change only `SITE` to the HTTPS origin from step 5, inside the existing quotes. Use no trailing slash.
+3. Select **Project Settings → Show appsscript.json manifest file in editor**. Return to **Editor → appsscript.json**. Replace its content with [sheet/appsscript.json](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/sheet/appsscript.json). Save. This manifest enables Drive v3 and controls access. No web app deployment is needed.
 4. Reload the Sheet. Look for **CRM** beside Help. On the Capital website choose **Theme and settings → Connect the Sheet**. Copy the one-time Sheet key.
 5. In the Sheet choose **CRM → Connect**. Check the account and permissions. After authorization repeat **CRM → Connect** if necessary. Paste the Sheet key into the prompt, never a cell. This starts scheduled sync every 15 minutes.
 6. Check **People**, **Applications**, **Questions** and **Sync**. Change a fictional **Next step** in a white cell. Choose **CRM → Sync now**. Verify the change online. Undo in **History** and sync again.
 
-**Check** · In Apps Script run `backup` once and verify a ZIP inside the private **High Finance CRM backups** folder. Leave the backup intact. Stop synchronization with **CRM → Stop syncing**. [Detailed Sheet help](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/sheet/README.md)
+**Check** · In Apps Script run `backup` once and verify a ZIP inside the private **High Finance CRM backups** folder. Leave the backup intact. Stop synchronization with **CRM → Stop syncing**. [Detailed Sheet help](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/sheet/README.md)
 
 ## 7. Optional email updates from Dot
 
 1. First complete Dot’s Outlook snapshot and approved text export. You need its `Email Index` tab and `Mail Text` folder. The Capital mail reader does not open your mailbox. It can send selected evidence to Capital and change CRM records. Use fictional data first.
 2. Open [Apps Script](https://script.google.com/) → **New project**. Name it **Capital Mail Test**. This is a standalone project. Keep it separate from the Capital Sheet project and all Dot scripts.
-3. Replace `Code.gs` with [mail/Code.gs](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/mail/Code.gs). As in step 6, show the manifest and replace it with [mail/appsscript.json](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/mail/appsscript.json). This one enables Sheets v4 and broad Drive read access. Confirm those permissions are acceptable.
+3. Replace `Code.gs` with [mail/Code.gs](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/mail/Code.gs). As in step 6, show the manifest and replace it with [mail/appsscript.json](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/mail/appsscript.json). This one enables Sheets v4 and broad Drive read access. Confirm those permissions are acceptable.
 4. In `SETTINGS` replace `site` with Capital’s HTTPS origin, `me` with your matching names, `school` with school domains and `skip` with excluded domains. Replace `workbook` with the Dot spreadsheet ID and `folder` with the **Mail Text** folder ID. Retain `Email Index` and `America/New_York`. Remove every `YOUR-` placeholder.
 5. In Capital choose **Theme and settings → Email → Connect email**. Save the new email key in **Project Settings → Script Properties → Add script property** with the lowercase property name `key`. Save. The owner and Sheet keys do not belong here.
 6. Select `checkNow` in the editor, click **Run**, verify permissions and inspect **Executions**. Use a recent fictional message with an English timestamp and a matching text file. Check the resulting evidence or review question in Capital.
 7. Once the single test succeeds, `connect` runs another check immediately and installs a 30-minute trigger. Use `pause` to stop that timer.
 
-**Check** · A replay should not create a duplicate. If nothing is read, verify the folder ID, `Mail key` and a displayed time like `Dec 30, 2026 3:00 PM`. [Mail format](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/mail/README.md)
+**Check** · A replay should not create a duplicate. If nothing is read, verify the folder ID, `Mail key` and a displayed time like `Dec 30, 2026 3:00 PM`. [Mail format](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/mail/README.md)
 
 ## 8. Optional assistant access
 
 1. Install [JonahOS Memory](https://github.com/JonahO-Dev/jonahos-shared-ai-memory) in the same Cloudflare account. Follow **Optional Capital connection** in its setup guide to add the `CRM` service binding to Memory.
 2. Reauthorize the assistant with read-only CRM access. Ask it to use `crm_today` on your fictional instance. Check for five CRM tools before considering any additional permissions.
 
-**Check** · The connector in `jonahos-test` is for development. Keep it off your live account. [More integrations](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/integrations.md) · [Empty database and recovery details](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/install.md) · [Access limits](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/ASSISTANTS.md)
+**Check** · The connector in `jonahos-test` is for development. Keep it off your live account. [More integrations](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/integrations.md) · [Empty database and recovery details](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/installation-reference.md) · [Access limits](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/ASSISTANTS.md)
 
 [Google manifest instructions](https://developers.google.com/apps-script/concepts/manifests) · [Cloudflare Workers setup](https://developers.cloudflare.com/workers/get-started/guide/)

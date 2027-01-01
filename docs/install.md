@@ -5,22 +5,21 @@
 | I want to… | Start here | What you need first |
 | --- | --- | --- |
 | Try the assistant in a minute | [Dot chat](dot.md) | A browser |
-| Track people and applications | [Capital](capital.md) | A browser for the kit preview, Node.js 24 for the app |
+| Track people and applications | [Capital](capital.md) | Node.js 24, npm and a browser |
 | Resume a project in another assistant | [Memory](memory.md) | Node.js 24 and npm |
 | Connect Outlook without a direct assistant connector | [Dot workbook](dot.md) then [Outlook](outlook-setup.md) | Approved Microsoft 365, Power Automate, Google Sheets and Drive |
 | Use everything | [Combined setup](#combined-setup) | Start with the three independent tests |
 
 ## Get the right ZIP
 
-**If you have the setup kit**, extract it once. Open `START-HERE.html` in the folder beside the four repositories. Use **Copy file** for script contents and **Copy** for commands. The kit keeps each implementation in its own folder. Do not upload the kit to any service.
-
-**If you are on GitHub**, select the tested downloads below for the components you want. Alternatively, **Code → Download ZIP** in each repository downloads its latest branch. The umbrella ZIP alone contains docs, media and checks.
+Download only the components you want. The ZIP links below point to the versions checked together. **Code → Download ZIP** in each repository gives the latest branch instead. If you have an older setup kit, extract fresh copies of Memory and Capital to get the updated development dependencies.
 
 | Tested download | What to do with it |
 | --- | --- |
-| [Memory ZIP](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/archive/ac769813290127ffa375f6912a07d05256ddbc73.zip) | Extract. Open the folder containing `package.json`. Wrangler deploys the Worker. |
-| [Chief of Staff ZIP](https://github.com/JonahO-Dev/jonahos-chief-of-staff/archive/8be17cd519f250e6ff0fe5833da9b3b96090bb44.zip) | Extract. Start in `demo/chat.html`. Keep `power-automate/Calendar-Control-v2.zip` zipped. |
-| [Capital ZIP](https://github.com/JonahO-Dev/jonahos-capital/archive/fb3eba1bb811c1b386537aad3687c6db90825106.zip) | Extract. Open the folder containing `package.json`, `crm`, `mail` and `sheet`. |
+| [JonahOS ZIP](https://github.com/JonahO-Dev/jonahos/archive/refs/heads/main.zip) | Optional. Extract to read these guides offline, watch the tour or run the combined checks. Get the applications separately below. |
+| [Memory ZIP](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/archive/ecc864792b9eeb901773d56f055dd800221c51a0.zip) | Extract. Open the folder containing `package.json`. Wrangler deploys the Worker. |
+| [Chief of Staff ZIP](https://github.com/JonahO-Dev/jonahos-chief-of-staff/archive/afb76c7178d2679e32619ec131c679c6be299ad7.zip) | Extract. Start in `demo/chat.html`. Keep `power-automate/Calendar-Control-v2.zip` zipped. |
+| [Capital ZIP](https://github.com/JonahO-Dev/jonahos-capital/archive/8bf93974139c8ea968b01ef4d3ef5c81da95f529.zip) | Extract. Open the folder containing `package.json`, `crm`, `mail` and `sheet`. |
 
 Windows → right-click each outer archive → **Extract All**. Mac → double-click. Move the extracted roots beside one another in a private folder. For the combined test, rename them exactly as below. Ignore `__MACOSX` and look inside any repeated wrapper folder.
 
@@ -32,7 +31,7 @@ JonahOS/
   jonahos-capital/
 ```
 
-**Check** · Each of those folders has its own `README.md`. No Git account is required to explore the public snapshots. Use fictional records. Check [safety and development advisories](../SECURITY.md) before connecting real services.
+**Check** · Each folder you downloaded should have its own `README.md`. No Git account is required to explore the public snapshots. Use fictional records. Check [safety and development advisories](../SECURITY.md) before connecting real services.
 
 ## Where each file goes
 

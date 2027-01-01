@@ -1,14 +1,14 @@
 # Asset and license notes
 
-The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses 16 unchanged component images and five direct captures of the local guided chat. The tour starts with an original illustrated handoff based on the [Memory example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/images/file-handoff.gif). The labeled simulation uses fictional figures and a user-initiated switch. Dot and Capital use local demo recordings.
+The JOS emblem is the shared project identity. The hero and social preview combine that mark with original screenshots from the Chief of Staff and Capital demos. The gallery uses 16 unchanged component images and five direct captures of the local guided chat. The tour starts with an original illustrated handoff based on the [Memory example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/images/file-handoff.gif). The labeled simulation uses fictional figures and a user-initiated switch. Dot and Capital use local demo recordings.
 
 | Directory | Origin | Notice |
 | --- | --- | --- |
-| `assets/memory` and `assets/jos.png` | [Memory images](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73/docs/images) | Copyright (c) 2026 Jonah |
-| `assets/dot` | [Chief of Staff 4.0.0-rc.3](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44), `screenshots`, `demo/chat.html` and the conversation recording | Copyright (c) 2026 Jonah |
-| `assets/capital` | [Capital images](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106/docs/images) | Copyright (c) 2026 Jonah |
+| `assets/memory` and `assets/jos.png` | [Memory images](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ecc864792b9eeb901773d56f055dd800221c51a0/docs/images) | Copyright (c) 2026 Jonah |
+| `assets/dot` | [Chief of Staff 4.0.0-rc.3](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/afb76c7178d2679e32619ec131c679c6be299ad7), `screenshots`, `demo/chat.html` and the conversation recording | Copyright (c) 2026 Jonah |
+| `assets/capital` | [Capital images](https://github.com/JonahO-Dev/jonahos-capital/tree/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/images) | Copyright (c) 2026 Jonah |
 
-The following MIT terms accompany the included component material. The umbrella’s original materials have no separate grant in this candidate. Provider names indicate interoperability and imply no endorsement.
+The following MIT terms accompany the included component material. The [MIT License](LICENSE) also covers the original JonahOS materials. Provider names indicate interoperability and imply no endorsement.
 
 MIT License
 

@@ -23,10 +23,10 @@ The film is silent with on-screen captions. The right column is a voiceover scri
 
 ## What the viewer sees
 
-The opening illustrates two chats with shared storage. It uses the [Memory budget example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/images/file-handoff.gif) and labels both chats as simulated. The person switches assistants manually. JonahOS retains a decision, a next step and a versioned link. Each assistant needs its own storage connection. Only confirmed saves survive an interruption.
+The opening illustrates two chats with shared storage. It uses the [Memory budget example](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/images/file-handoff.gif) and labels both chats as simulated. The person switches assistants manually. JonahOS retains a decision, a next step and a versioned link. Each assistant needs its own storage connection. Only confirmed saves survive an interruption.
 
 [Run the local budget check](../docs/verification.md#replay-the-budget-handoff) or [try it across two accounts](../docs/memory.md#8-save-and-resume-automatically). The local check uses the actual Memory service with simulated storage and two callback profiles. It cannot certify a provider session.
 
-The center section uses the [approved Chief of Staff recording](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/docs/images/conversation.gif) in full, with chapter captions beside the chat. Dot is the guided offline example with scripted replies. The calendar is simulated. No live accounts or real records appear. Capital is a browser recording of the local app with fictional data.
+The center section uses the [approved Chief of Staff recording](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/docs/images/conversation.gif) in full, with chapter captions beside the chat. Dot is the guided offline example with scripted replies. The calendar is simulated. No live accounts or real records appear. Capital is a browser recording of the local app with fictional data.
 
 For [setup](../docs/install.md), open `demo/chat.html` in Dot or reproduce its prompts with `tests/tour.py`. In Capital open **Network → Map** and **Contacts → All → Elia Fern**. Keep credentials and personal records out of recordings.

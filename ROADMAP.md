@@ -4,7 +4,7 @@ These are proposed milestones. [Current build](docs/release.md)
 
 | Priority | Work | Evidence needed |
 | --- | --- | --- |
-| Before promotion | Recheck development dependencies and test the reviewed version set again | Updated audits and passing contract checks |
+| Each release | Repeat dependency audits and integration tests at the proposed commits | Updated audits and passing contract checks |
 | First-time setup | Observe a new user testing the guided chat and configuring one component | Record confusing instructions and repeat the clean setup |
 | Hosted evaluation | Validate workbook recalculation, restricted Outlook relay and briefing access in an authorized test tenant | Replayed snapshot, a read-only audit and an incomplete receipt that stays unresolved |
 | Client evaluation | Carry the same fictional task through three actual client sessions | Consent scope, observed tool calls and retained decision at each step |

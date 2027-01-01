@@ -2,6 +2,8 @@
 
 [Overview](../README.md) · [89-second tour](../demo/JonahOS-Tour.mp4) · [Narration and shot list](../demo/storyboard.md)
 
+![Dot chat and the Capital pipeline](../assets/hero.png)
+
 All 21 views below are original browser captures from the [checked builds](compatibility.md). Click a picture for the full resolution. The records are fictional. The three scenarios are independent.
 
 ## Memory
@@ -21,7 +23,7 @@ All 21 views below are original browser captures from the [checked builds](compa
 Read the new revision and merge only the intended change. The original draft stays visible.
 </details>
 
-These are the project’s own local interfaces. No native vendor chat is pictured. [Memory gallery and reproduction steps](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/gallery.md)
+These are the project’s own local interfaces. No native vendor chat is pictured. [Memory gallery and reproduction steps](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/gallery.md)
 
 ## Dot
 
@@ -33,7 +35,7 @@ These are the project’s own local interfaces. No native vendor chat is picture
 | **“Yes, move it”** | **“Any internships I missed?”** |
 | [![Dot verifies a new time after confirmation](../assets/dot/chat-move.png)](../assets/dot/chat-move.png) | [![Dot finds a deadline but no submission receipt](../assets/dot/chat-opportunity.png)](../assets/dot/chat-opportunity.png) |
 
-[Check a targeted removal](../assets/dot/chat-undo.png) · [Play the conversation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/8be17cd519f250e6ff0fe5833da9b3b96090bb44/docs/images/conversation.gif)
+[Check a targeted removal](../assets/dot/chat-undo.png) · [Play the conversation](https://github.com/JonahO-Dev/jonahos-chief-of-staff/blob/afb76c7178d2679e32619ec131c679c6be299ad7/docs/images/conversation.gif)
 
 <details>
 <summary>Inspect the supporting workspace and source records</summary>
@@ -59,7 +61,7 @@ The local briefing uses scripted prose. The calendar receipt demonstrates the lo
 | [![Upcoming priorities in Today](../assets/capital/today.png)](../assets/capital/today.png) | [![Applications grouped by stage](../assets/capital/pipeline.png)](../assets/capital/pipeline.png) |
 | [![Introduction map for the demo network](../assets/capital/map.png)](../assets/capital/map.png) | [![Elia’s contact profile and personal conversation history](../assets/capital/friend.png)](../assets/capital/friend.png) |
 
-[Capital capture workflow](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/gallery.md)
+[Capital capture workflow](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/gallery.md)
 
 ## On a phone
 

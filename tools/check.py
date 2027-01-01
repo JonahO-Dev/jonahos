@@ -99,6 +99,11 @@ def main():
     require(struct.unpack(">II", (ASSETS / "social-preview.png").read_bytes()[16:24])
             == (1280, 640), "social preview dimensions")
     require((ROOT / "demo/JonahOS-Tour.mp4").read_bytes()[4:8] == b"ftyp", "tour")
+    tour = (ROOT / "demo/JonahOS-Tour.gif").read_bytes()
+    require(tour.startswith(b"GIF89a") and b"NETSCAPE2.0\x03\x01\x00\x00" in tour[:1024], "looping tour")
+    top = readme.partition("## Start here")[0]
+    require('src="demo/JonahOS-Tour.gif"' in top and 'href="demo/JonahOS-Tour.mp4"' in top,
+            "tour and video link near the top of the README")
     instructions = (ROOT / "examples/assistant-instructions.txt").read_text(encoding="utf-8")
     require(0 < len(instructions) <= 1500, "assistant instruction length")
     require("```text\n" + instructions + "```" in pages[ROOT / "docs/memory.md"],

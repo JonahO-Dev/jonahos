@@ -1,18 +1,21 @@
+<h1 align="center"><img src="assets/jos.png" alt="" width="42" align="center"> JonahOS</h1>
+<p align="center"><strong>A personal operating system for the AI era.</strong></p>
+
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="JonahOS — A personal operating system for the AI era. Dot chat with a confirmed calendar change and the Capital pipeline.">
+  <a href="demo/JonahOS-Tour.mp4"><img src="demo/JonahOS-Tour.gif" width="100%" alt="89-second tour. Hand a budget from ChatGPT to Claude, resolve a calendar conflict with Dot, then explore a network in Capital."></a>
 </p>
 
 <p align="center">
-  <a href="demo/JonahOS-Tour.mp4"><strong>Watch the 89-second tour</strong></a> &nbsp; · &nbsp;
-  <a href="docs/gallery.md">Screenshots</a> &nbsp; · &nbsp;
+  <a href="https://github.com/JonahO-Dev/jonahos/raw/refs/heads/main/demo/JonahOS-Tour.mp4"><strong>Full-resolution MP4 · 89 seconds</strong></a> &nbsp; · &nbsp;
   <a href="docs/install.md">Step-by-step setup</a> &nbsp; · &nbsp;
+  <a href="docs/gallery.md">Screenshots</a> &nbsp; · &nbsp;
   <a href="docs/architecture.md">Architecture</a> &nbsp; · &nbsp;
-  <a href="docs/evidence.md">Results</a>
+  <a href="CHANGELOG.md">Version history</a>
 </p>
 
-# JonahOS
+*The tour uses fictional data. It opens with a simulated handoff, then shows Dot’s guided chat and the local Capital app.*
 
-**A personal operating system for the AI era.** Keep a project moving between assistants, find commitments buried in your inbox, and remember who helped you along the way.
+Keep a project moving between assistants, find commitments buried in your inbox, and remember who helped you along the way.
 
 Start with the problem you have. Each component works on its own. This repository connects the guides, examples and compatibility checks. The applications live in their own repositories.
 
@@ -21,7 +24,7 @@ Start with the problem you have. Each component works on its own. This repositor
 | [![A read-only MCP client retrieves a field guide](assets/memory/05-reader.png)](assets/memory/05-reader.png) | [![Dot calls out a scheduling conflict and suggests a later time](assets/dot/chat-conflict.png)](assets/dot/chat-conflict.png) | [![Applications grouped by stage](assets/capital/pipeline.png)](assets/capital/pipeline.png) |
 | **Where did I leave off?** Resume a project with its goal, decisions and next step. | **What needs attention?** Review a promise, a decision and a calendar conflict together. | **Who should I follow up with?** Connect applications to conversations and introductions. |
 | MCP · Workers · D1 · KV | Dot · Sheets · Apps Script · Power Automate | JavaScript · Workers · D1 |
-| [0.6.0-rc.1 · source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ac769813290127ffa375f6912a07d05256ddbc73) | [4.0.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/8be17cd519f250e6ff0fe5833da9b3b96090bb44) | [0.6.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-capital/tree/fb3eba1bb811c1b386537aad3687c6db90825106) |
+| [0.6.0-rc.1 · source](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/tree/ecc864792b9eeb901773d56f055dd800221c51a0) | [4.0.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-chief-of-staff/tree/afb76c7178d2679e32619ec131c679c6be299ad7) | [0.6.0-rc.3 · source](https://github.com/JonahO-Dev/jonahos-capital/tree/8bf93974139c8ea968b01ef4d3ef5c81da95f529) |
 
 *Actual local screens with fictional records. Dot is the assistant in JonahOS Chief of Staff. Its offline demo simulates provider responses. [View desktop and mobile captures](docs/gallery.md).*
 
@@ -42,7 +45,7 @@ With Git and Node.js 24, run this in an empty directory. No cloud account or mod
 ```sh
 git clone https://github.com/JonahO-Dev/jonahos-shared-ai-memory.git
 cd jonahos-shared-ai-memory
-git checkout --detach ac769813290127ffa375f6912a07d05256ddbc73
+git checkout --detach ecc864792b9eeb901773d56f055dd800221c51a0
 npm ci
 npm run handoff
 ```
@@ -59,7 +62,7 @@ In the [tour](demo/JonahOS-Tour.mp4), ChatGPT saves a $5,000 budget, a decision 
 
 The chats illustrate a workflow with shared storage. [Set up automatic saves and retrieval](docs/memory.md#8-save-and-resume-automatically) in ChatGPT and Claude, or [run the local handoff check](docs/verification.md#replay-the-budget-handoff).
 
-Use Memory on its own for project notes or grant a connected client separate access to Capital. Store a file reference once and give each assistant its own file access. Saving the link never grants permission to open it. [Install Memory](docs/install.md#memory) · [Client setup](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ac769813290127ffa375f6912a07d05256ddbc73/docs/clients.md) · [Try a checkpoint](examples/checkpoint.json)
+Use Memory on its own for project notes or grant a connected client separate access to Capital. Store a file reference once and give each assistant its own file access. Saving the link never grants permission to open it. [Install Memory](docs/install.md#memory) · [Client setup](https://github.com/JonahO-Dev/jonahos-shared-ai-memory/blob/ecc864792b9eeb901773d56f055dd800221c51a0/docs/clients.md) · [Try a checkpoint](examples/checkpoint.json)
 
 ### Dot · Run your day in chat
 
@@ -82,7 +85,7 @@ Track recruiting across finance, software engineering, consulting and other fiel
 
 [![Capital network view with a map of introductions and an activity panel](assets/capital/map.png)](assets/capital/map.png)
 
-[Install Capital](docs/install.md#capital) · [Explore the recruiting and relationship guide](https://github.com/JonahO-Dev/jonahos-capital/blob/fb3eba1bb811c1b386537aad3687c6db90825106/docs/guide.md) · [See a personal contact](assets/capital/friend.png)
+[Install Capital](docs/install.md#capital) · [Explore the recruiting and relationship guide](https://github.com/JonahO-Dev/jonahos-capital/blob/8bf93974139c8ea968b01ef4d3ef5c81da95f529/docs/guide.md) · [See a personal contact](assets/capital/friend.png)
 
 ## How the pieces fit
 
@@ -127,10 +130,10 @@ The 89-second tour opens with a simulated ChatGPT → Claude handoff. Dot’s gu
 
 ## Privacy and release status
 
-Use fictional records first. Each hosted component needs its own credentials. Keep calendar writes off during setup. Use the Outlook bridge only when the organization permits every transfer and destination. Read the [security notes](SECURITY.md) before connecting accounts, including current development dependency findings.
+Use fictional records first. Each hosted component needs its own credentials. Keep calendar writes off during setup. Use the Outlook bridge only when the organization permits every transfer and destination. Read the [security notes](SECURITY.md) for permissions, development tools and recovery steps.
 
 **Umbrella 0.1.0-rc.3** · [Release notes](docs/release.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
 ## Author and acknowledgments
 
-Built by [Jonah Ohiri](https://github.com/JonahO-Dev). Thanks to the maintainers of the Model Context Protocol SDK, Cloudflare Workers tooling and Playwright. [Component licenses and asset credits](NOTICE.md).
+Built by [Jonah Ohiri](https://github.com/JonahO-Dev). Thanks to the maintainers of the Model Context Protocol SDK, Cloudflare Workers tooling and Playwright. [MIT License](LICENSE) · [Component licenses and asset credits](NOTICE.md).

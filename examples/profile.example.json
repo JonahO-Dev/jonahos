@@ -1,0 +1,11 @@
+{
+  "name": "Alex", "assistant": "Dot", "timeZone": "America/New_York",
+  "workbook": "PRIVATE_SHEET_URL", "textFolder": "PRIVATE_FOLDER_URL",
+  "outlook": "work", "inboundFolder": null, "gmailAccounts": [],
+  "calendars": ["JonahOS Testing"], "primary": "Calendar",
+  "priorities": ["client delivery", "coursework", "people", "health"],
+  "focus": "project management", "voice": "warm, direct, one light touch",
+  "briefing": "09:30", "history": "10:30",
+  "calendarWrites": false, "invitationReplies": false, "recordHistory": false,
+  "sharedMemory": false, "externalResearch": false
+}

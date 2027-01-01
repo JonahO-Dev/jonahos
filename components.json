@@ -1,0 +1,27 @@
+{
+  "name": "jonahos",
+  "version": "0.1.0-rc.1",
+  "reviewed": "2026-12-31",
+  "components": {
+    "memory": {
+      "name": "JonahOS Memory",
+      "version": "0.6.0-rc.1",
+      "repo": "https://github.com/JonahO-Dev/jonahos-shared-ai-memory",
+      "commit": "ac769813290127ffa375f6912a07d05256ddbc73"
+    },
+    "dot": {
+      "name": "JonahOS Chief of Staff",
+      "version": "4.0.0-rc.2",
+      "repo": null,
+      "archive": "jonahos-chief-of-staff-4.0.0-rc.2.zip",
+      "sha256": "f37a4714224f22562196bee7499bb836255ffdabd5cc63d325a3482754249cf5"
+    },
+    "capital": {
+      "name": "JonahOS Capital",
+      "version": "0.6.0-rc.3",
+      "repo": "https://github.com/JonahO-Dev/jonahos-capital",
+      "commit": "fb3eba1bb811c1b386537aad3687c6db90825106",
+      "schema": 5
+    }
+  }
+}

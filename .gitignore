@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.env*
+.dev.vars*
+.wrangler/
+*.local.*
+*.zip
+*.bundle
+*.log
+private/
+backups/
+__pycache__/

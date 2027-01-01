@@ -1,0 +1,11 @@
+{
+  "project": "demo",
+  "key": "garden",
+  "title": "Campus garden",
+  "objective": "Make the plant map work offline.",
+  "current_state": "The first map loads on a phone.",
+  "add_decisions": ["Keep the map available without a network."],
+  "next_action": "Try a search in airplane mode.",
+  "expected_version": 0,
+  "source": "Fictional garden walkthrough"
+}
